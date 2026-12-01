@@ -15,7 +15,7 @@ spec:
       enableServiceLinks: false
       containers:
         - name: web
-          image: ghcr.io/hengky1518/guestbook:85a41cc
+          image: ghcr.io/hengky1518/guestbook:b3bccaf
           ports:
             - containerPort: 5000
           envFrom:
